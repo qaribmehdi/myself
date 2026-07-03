@@ -1,0 +1,25 @@
+/* Style for the body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 20px;
+}
+
+/* Style for main heading */
+h1 {
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* Style for subheading */
+h2 {
+    color: #16a085;
+    margin-top: 20px;
+}
+
+/* Style for paragraph */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+}
